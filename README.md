@@ -6,6 +6,8 @@
 
 > No ads. No signup. Just schedule.
 
+Built from real-life experience, through trial and error together with AI.
+
 **MeridiMeet** is a free, real-time timezone scheduler built for global teams, gaming clans, and anyone coordinating across timezones.
 
 🔗 **[Try it now → meridibrand.com/meet](https://meridibrand.com/meet)**
@@ -29,7 +31,7 @@
 | 🔗 **Short URL Sharing** | Clean `?id=xxx` links instead of long encoded URLs — copy the link again anytime |
 | 👑 **Smart Best Time** | Tied scores all get 👑 — no one gets left out. Head count (⭕ · 🔺) on every slot |
 | 📅 **Add to Calendar** | Save the 👑 BEST slot as an .ics file — opens in each person's own time zone, no server |
-| ☀️ **Light & Dark** | Matrix Green dark by default, light mode for everyday use |
+| 🎨 **6 Themes** | Light: ☀️ Clear Sky · 🍵 Gentle · 🌿 Fresh Green / Dark: 🌙 Starlight · 🌇 Dusk · ✨ Firefly — shared with other Meridi tools on this device |
 | ⌨️ **Keyboard & Mobile Friendly** | Answer with 1 · 2 · 3 keys on PC; big ⭕🔺✖️ buttons on phones |
 | 🎮 **Built for Gaming & Global Teams** | Perfect for Discord clans, guilds, and international meetups |
 | 🆓 **100% Free** | No hidden fees. No premium tier. Free forever. |
@@ -76,15 +78,23 @@ That's it. No signup. No install. No hassle.
 
 ## 📜 Changelog
 
+### 🎨 v2.1.0 — 2026-12-11
+- New: 6 shared Meridi themes — Light: ☀️ Clear Sky · 🍵 Gentle · 🌿 Fresh Green / Dark: 🌙 Starlight · 🌇 Dusk · ✨ Firefly<br>
+- New: 🎨 Theme button (top right) opens a 3×2 picker; your choice is shared with other Meridi tools on this device<br>
+- New: keyboard friendly — arrow keys to choose, Esc to close<br>
+- Changed: colors change smoothly; buttons are 48 px or larger<br>
+- Changed: your old Light/Dark choice carries over (Light → 🌿 Fresh Green, Dark → ✨ Firefly)<br>
+
 ### ☕ v2.0.3 — 2026-11-24
-- Changed: after your link is created, the message now stays 2 s (was 3 s) before opening the board
-- Changed: press OK to go to the board right away — no more waiting
+- Changed: after your link is created, the message now stays 2 s (was 3 s) before opening the board<br>
+- Changed: press OK to go to the board right away — no more waiting<br>
+
 ### 📅 v2.0.2 — 2026-11-24
 - New: 📅 "Add to calendar" for the 👑 BEST slot — a small .ics file made on the spot (no server). Pick the length (30 min – 3 h). Opens in each person's own time zone
 - New: 🌍 "Show my time" switches the board between the organizer's time and your own (remembered on this device)
 - New: head count on each slot (⭕ 2 · 🔺 0), also on the 👑 BEST row
 - New: 🔗 copy the event link again from the board (for adding people later)
-- New: ☀️ Light mode for everyday use (top-right button, remembered; Matrix Green dark stays the default)
+- New: ☀️ Light mode for everyday use (top-right button, remembered; green dark stays the default)
 - New: ⌨️ keyboard answers on PC — 1 ⭕ · 2 🔺 · 3 ✖️, ↑↓ to move
 - New: open with `?title=` and `?desc=` to pre-fill the event name and description
 - New: 🏆 "Make a tournament bracket" link under the board (MeridiPlay)
