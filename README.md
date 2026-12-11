@@ -32,7 +32,7 @@ Built from real-life experience, through trial and error together with AI.
 | 👑 **Smart Best Time** | Tied scores all get 👑 — no one gets left out. Head count (⭕ · 🔺) on every slot |
 | 📅 **Add to Calendar** | Save the 👑 BEST slot as an .ics file — opens in each person's own time zone, no server |
 | 🎨 **6 Themes** | Light: ☀️ Clear Sky · 🍵 Gentle · 🌿 Fresh Green / Dark: 🌙 Starlight · 🌇 Dusk · ✨ Firefly — shared with other Meridi tools on this device |
-| ⌨️ **Keyboard & Mobile Friendly** | Answer with 1 · 2 · 3 keys on PC; big ⭕🔺✖️ buttons on phones |
+| ⌨️ **Keyboard & Mobile Friendly** | Type your name, press Enter, then answer with 1 · 2 · 3 keys on PC; big ⭕🔺✖️ buttons on phones |
 | 🎮 **Built for Gaming & Global Teams** | Perfect for Discord clans, guilds, and international meetups |
 | 🆓 **100% Free** | No hidden fees. No premium tier. Free forever. |
 | 🚫 **No Ads** | Zero ads. No tracking cookies. Only an anonymous page-view count via GoatCounter. |
@@ -77,6 +77,10 @@ That's it. No signup. No install. No hassle.
 ---
 
 ## 📜 Changelog
+
+### ⌨️ v2.1.1 — 2026-12-11
+- New: press Enter in the name box to jump to the first time slot, then answer with 1 · 2 · 3 — no mouse needed<br>
+- Enter while converting Japanese text (IME) does nothing; on phones it just closes the keyboard<br>
 
 ### 🎨 v2.1.0 — 2026-12-11
 - New: 6 shared Meridi themes — Light: ☀️ Clear Sky · 🍵 Gentle · 🌿 Fresh Green / Dark: 🌙 Starlight · 🌇 Dusk · ✨ Firefly<br>
