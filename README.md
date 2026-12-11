@@ -57,7 +57,7 @@ Built from real-life experience, through trial and error together with AI.
 - 💬 **Discord Communities** — Plan events without timezone confusion
 - 🌏 **Remote Teams** — Schedule meetings with global colleagues
 - 🍻 **Friends Abroad** — Plan online hangouts with overseas friends
-- 🏆 **Tournament Organizers** — Find a time for each match, then build the bracket with MeridiPlay
+- 🏆 **Tournament Organizers** — Build the bracket with MeridiPlay, then press 📅 "Pick a time" on any match to open MeridiMeet with the match name filled in
 - 👥 **Anyone** — Who's ever struggled with "What time is that in my timezone?"
 
 ---
